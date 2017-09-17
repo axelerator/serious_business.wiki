@@ -85,7 +85,7 @@ By having the developer specify a unique key with each guard it's also possible 
 ### Traceability of changes
 
 The question of the client *'how can we see who did what and when?'* typically occurs not in the first lifecycle phase of a product.
-Since each type has it's each class it's also simple to assign a human readable name to that.
+Since each type has its each class it's also simple to assign a human readable name to that.
 And since action objects are also designed as active_record objects you also automatically get a history of executed actions in the database. 
 
 
